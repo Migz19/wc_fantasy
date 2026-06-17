@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "523750357215",
+    "project_id": "hallo-amerika-leage",
+    "storage_bucket": "hallo-amerika-leage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523750357215:android:dae6061b7f1aaf1722d16a",
+        "android_client_info": {
+          "package_name": "com.fantasyLeague.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg1oORCDRgXQp6g-ajvbdKqYg2io69zZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523750357215:android:bab1822b0f194db122d16a",
+        "android_client_info": {
+          "package_name": "com.halloamerica.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg1oORCDRgXQp6g-ajvbdKqYg2io69zZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523750357215:android:650cfe6cd2f9320b22d16a",
+        "android_client_info": {
+          "package_name": "com.halloamerika.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg1oORCDRgXQp6g-ajvbdKqYg2io69zZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
